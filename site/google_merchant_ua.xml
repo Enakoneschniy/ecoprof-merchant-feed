@@ -1200,17 +1200,18 @@
   </item>
   <item>
    <g:id>8374</g:id>
-   <g:title>Сироватка для обличчя AVR Serum Redness, AV&amp;eco.prof.cosmetics</g:title>
+   <g:title>Сироватка для обличчя AVR Serum Redness, 30 мл, AV&amp;eco.prof.cosmetics</g:title>
    <g:description><![CDATA[Сироватка Avr розроблена з урахуванням шкіри з ознаками розацеа, куперозу та чутливості шкіри. Має унікальний багатий склад: ніацинамід 3%; ескулін, есцин, кофеїн, рутин — допомагають зміцнити стінки кровоносних судин, мають дренажну дію; фосфоліпіди, сквалан та кераміди — сприяють заспокоєнню чутливих ділянок, допомагають зміцнити бар’єр шкіри. Основні характеристики: розроблена з дерматологом; має гелеву текстуру, що легко вбирається; універсальний засіб може застосовуватися як вранці, так і ввечері; відчуття мінімальної липкості під час нанесення; має ніжний, нейтральний аромат. Рекомендується попередньо проводити патч-тест для виключення індивідуальної реакції або непереносимості!]]></g:description>
    <g:link>https://ecosmeticprof.com/syrovatka-avr-serum-redness-0032-ua</g:link>
    <g:image_link>https://ecosmeticprof.com/image/cache/catalog/%20%D1%84%D0%BE%D0%BD/IMG_4747-960x960.jpeg</g:image_link>
-   <g:availability>out_of_stock</g:availability>
+   <g:availability>in_stock</g:availability>
    <g:price>1240.00 UAH</g:price>
    <g:brand>AV&amp;eco.prof.cosmetics</g:brand>
    <g:identifier_exists>no</g:identifier_exists>
    <g:condition>new</g:condition>
    <g:google_product_category>567</g:google_product_category>
    <g:product_type>Обличчя &gt; Сироватки</g:product_type>
+   <g:unit_pricing_measure>30 ml</g:unit_pricing_measure>
    <g:product_detail>
     <g:section_name>Опис ознак</g:section_name>
     <g:attribute_name>Вік</g:attribute_name>
@@ -2292,6 +2293,58 @@
    <g:custom_label_3>price_1200_1999</g:custom_label_3>
   </item>
   <item>
+   <g:id>8397</g:id>
+   <g:title>Бальзам для губ SPF 15 Nude, 5 г, AV&amp;eco.prof.cosmetics</g:title>
+   <g:description><![CDATA[Цей розкішний бальзам забезпечує надійний захист від сонця з SPF 15 та інтенсивно зволожує шкіру губ, сприяючи їх відновленню та захисту від зовнішнього негативного впливу. Має приємний запах винограду, напівпрозорий нюдовий колір та приємну танучу текстуру. Інгредієнт Ultra Filling Spheres, в склад якого входить гіалуронова кислота, після нанесення на шкіру сфери проникають у верхні шари епідермісу, поглинають воду і набухають. Збільшення об’єму спричиняє миттєвий наповнюючий ефект для зморшок, а шкіра інтенсивно зволожується. Рекомендується попередньо проводити патч-тест для виключення індивідуальної реакції або непереносимості!]]></g:description>
+   <g:link>https://ecosmeticprof.com/balzam-dlya-gub-spf-15-nude</g:link>
+   <g:image_link>https://ecosmeticprof.com/image/cache/catalog/%20%D1%84%D0%BE%D0%BD/%20%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B1%D0%B0%D0%BB%D1%8C%D0%B7%D0%B0%D0%BC%D1%83%20NUDE-960x960.png</g:image_link>
+   <g:availability>in_stock</g:availability>
+   <g:price>630.00 UAH</g:price>
+   <g:brand>AV&amp;eco.prof.cosmetics</g:brand>
+   <g:identifier_exists>no</g:identifier_exists>
+   <g:condition>new</g:condition>
+   <g:google_product_category>2844</g:google_product_category>
+   <g:product_type>Обличчя &gt; SPF</g:product_type>
+   <g:unit_pricing_measure>5 g</g:unit_pricing_measure>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Вік</g:attribute_name>
+    <g:attribute_value>10+</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Призначення</g:attribute_name>
+    <g:attribute_value>для губ</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Час застосування</g:attribute_name>
+    <g:attribute_value>день, ніч</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Стать</g:attribute_name>
+    <g:attribute_value>унісекс</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Класифікація</g:attribute_name>
+    <g:attribute_value>дерматокосметика</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Тип шкіри</g:attribute_name>
+    <g:attribute_value>всі типи шкіри</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Зроблено в</g:attribute_name>
+    <g:attribute_value>Україна</g:attribute_value>
+   </g:product_detail>
+   <g:custom_label_0>Товари партнерів</g:custom_label_0>
+   <g:custom_label_3>price_0_799</g:custom_label_3>
+  </item>
+  <item>
    <g:id>8398</g:id>
    <g:title>М’яка пінка для інтимної гігієни, 150 мл, AV&amp;eco.prof.cosmetics</g:title>
    <g:description><![CDATA[Пінка розроблена для делікатного очищення інтимних зон. Формула розроблена з урахуванням природного рівня pH інтимної зони, щоб підтримувати фізіологічний баланс та відчуття комфорту протягом дня. Має приємний аромат та густу піну. Текстура пінки легко розподіляється та швидко змивається, залишаючи відчуття свіжості. Компоненти підібрані з урахуванням потреб мікрофлори інтимних зон. Має в складі про- та пребіотики та Д-пантенол. Рекомендується попередньо проводити патч-тест для виключення індивідуальної реакції або непереносимості!]]></g:description>
@@ -2377,58 +2430,6 @@
     <g:section_name>Опис ознак</g:section_name>
     <g:attribute_name>Тип шкіри</g:attribute_name>
     <g:attribute_value>всі типи шкіри</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Зроблено в</g:attribute_name>
-    <g:attribute_value>Україна</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Класифікація</g:attribute_name>
-    <g:attribute_value>дерматокосметика</g:attribute_value>
-   </g:product_detail>
-   <g:custom_label_0>Товари партнерів</g:custom_label_0>
-   <g:custom_label_3>price_1200_1999</g:custom_label_3>
-  </item>
-  <item>
-   <g:id>8400</g:id>
-   <g:title>Заспокійливий крем для обличчя Redness Recovery Cream, AV&amp;eco.prof.cosmetics</g:title>
-   <g:description><![CDATA[Заспокійливий крем призначений для покращення стану при розацеа та куперозі. Розроблений з урахуванням потреб догляду за чутливою шкірою. Унікальний активний інгредієнт Endothelyol® зменшує видимість кровоносних судин, механізми неоваскуляризації (розростання судин), покращуючи тон шкіри. NovHyal® Biotech G — «третє покоління» гіалуронової кислоти — збільшує синтез гіалуронової кислоти на 282% за 48 годин, стимулює синтез гіалуронової кислоти. Uniprosyn PS-18 зміцнює шкірний бар'єр, впливаючи на основні причини його зневоднення. Крем підходить для щоденного використання. Текстура легкої-середньої щільності, нейтральний запах, швидко вбирається. Дія засобу: покращує тон шкіри; мінімізує подразнення; глибоко зволожує. Рекомендується попередньо проводити патч-тест для виключення індивідуальної реакції або непереносимості!]]></g:description>
-   <g:link>https://ecosmeticprof.com/krem-redness-recovery-cream</g:link>
-   <g:image_link>https://ecosmeticprof.com/image/cache/catalog/%20%D1%84%D0%BE%D0%BD/IMG_4740-960x960.jpeg</g:image_link>
-   <g:additional_image_link>https://ecosmeticprof.com/image/cache/catalog/production/8400/krem-redness-recovery-cream-4-960x960.jpg</g:additional_image_link>
-   <g:availability>out_of_stock</g:availability>
-   <g:price>1240.00 UAH</g:price>
-   <g:brand>AV&amp;eco.prof.cosmetics</g:brand>
-   <g:identifier_exists>no</g:identifier_exists>
-   <g:condition>new</g:condition>
-   <g:google_product_category>2592</g:google_product_category>
-   <g:product_type>Обличчя &gt; Креми</g:product_type>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Вік</g:attribute_name>
-    <g:attribute_value>12+</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Призначення</g:attribute_name>
-    <g:attribute_value>зволоження</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Час застосування</g:attribute_name>
-    <g:attribute_value>день, ніч</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Стать</g:attribute_name>
-    <g:attribute_value>унісекс</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Тип шкіри</g:attribute_name>
-    <g:attribute_value>чутлива, купероз, розацеа, суха</g:attribute_value>
    </g:product_detail>
    <g:product_detail>
     <g:section_name>Опис ознак</g:section_name>
@@ -2648,60 +2649,6 @@
     <g:section_name>Опис ознак</g:section_name>
     <g:attribute_name>Тип шкіри</g:attribute_name>
     <g:attribute_value>жирна, комбінована, акне, жирною себорея, розацеа</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Зроблено в</g:attribute_name>
-    <g:attribute_value>Україна</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Класифікація</g:attribute_name>
-    <g:attribute_value>дерматокосметика</g:attribute_value>
-   </g:product_detail>
-   <g:custom_label_0>Основна лінійка</g:custom_label_0>
-   <g:custom_label_3>price_800_999</g:custom_label_3>
-  </item>
-  <item>
-   <g:id>8407</g:id>
-   <g:title>Сироватка для обличчя Green Barrier Serum, 30 мл, Eco.prof.cosmetics</g:title>
-   <g:description><![CDATA[Енергізуюча активна сироватка для обличчя глибоко зволожує шкіру. Наноемульсія наддрібних частинок високоочищеного коензиму Q10, токоферолу та похідного вітаміну C стимулює вироблення колагену, захищає від фотостаріння та омолоджує шкіру шляхом активації мітохондрій. Сироватка підходить для всіх типів шкіри, що потребують живлення та зволоження, а також для вікової шкіри.]]></g:description>
-   <g:link>https://ecosmeticprof.com/sirovatka-green-barrier-serum</g:link>
-   <g:image_link>https://ecosmeticprof.com/image/cache/catalog/white%20background%2007.10/IMG_3546-960x960.JPEG</g:image_link>
-   <g:additional_image_link>https://ecosmeticprof.com/image/cache/catalog/production/8407/sirovatka-green-barrier-serum-4-960x960.jpg</g:additional_image_link>
-   <g:additional_image_link>https://ecosmeticprof.com/image/cache/catalog/production/8407/sirovatka-green-barrier-serum-3-960x960.jpg</g:additional_image_link>
-   <g:availability>in_stock</g:availability>
-   <g:price>930.00 UAH</g:price>
-   <g:brand>Eco.prof.cosmetics</g:brand>
-   <g:identifier_exists>no</g:identifier_exists>
-   <g:condition>new</g:condition>
-   <g:google_product_category>567</g:google_product_category>
-   <g:product_type>Обличчя &gt; Сироватки</g:product_type>
-   <g:unit_pricing_measure>30 ml</g:unit_pricing_measure>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Вік</g:attribute_name>
-    <g:attribute_value>10+</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Призначення</g:attribute_name>
-    <g:attribute_value>зволоження</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Час застосування</g:attribute_name>
-    <g:attribute_value>день, ніч</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Стать</g:attribute_name>
-    <g:attribute_value>унісекс</g:attribute_value>
-   </g:product_detail>
-   <g:product_detail>
-    <g:section_name>Опис ознак</g:section_name>
-    <g:attribute_name>Тип шкіри</g:attribute_name>
-    <g:attribute_value>всі типи шкіри, особливо суха, вікова, нормальна, чутлива</g:attribute_value>
    </g:product_detail>
    <g:product_detail>
     <g:section_name>Опис ознак</g:section_name>
@@ -4922,6 +4869,58 @@
     <g:attribute_value>дерматокосметика</g:attribute_value>
    </g:product_detail>
    <g:custom_label_0>Основна лінійка</g:custom_label_0>
+   <g:custom_label_3>price_0_799</g:custom_label_3>
+  </item>
+  <item>
+   <g:id>8477</g:id>
+   <g:title>Бальзам для губ SPF 15 Pink, 5 г, AV&amp;eco.prof.cosmetics</g:title>
+   <g:description><![CDATA[Цей розкішний бальзам забезпечує надійний захист від сонця з SPF 15 та інтенсивно зволожує шкіру губ, сприяючи їх відновленню та захисту від зовнішнього негативного впливу. Має приємний запах винограду, напівпрозорий рожевий колір та приємну танучу текстуру. Інгредієнт Ultra Filling Spheres, в склад якого входить гіалуронова кислота, після нанесення на шкіру сфери проникають у верхні шари епідермісу, поглинають воду і набухають. Збільшення об’єму спричиняє миттєвий наповнюючий ефект для зморшок, а шкіра інтенсивно зволожується. Рекомендується попередньо проводити патч-тест для виключення індивідуальної реакції або непереносимості!]]></g:description>
+   <g:link>https://ecosmeticprof.com/index.php?route=product/product&amp;product_id=8477</g:link>
+   <g:image_link>https://ecosmeticprof.com/image/cache/catalog/%20%D1%84%D0%BE%D0%BD/%20%D0%B7%D0%B2%D0%BE%D0%BB%D0%BE%D0%B6%D1%83%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%B1%D0%B0%D0%BB%D1%8C%D0%B7%D0%B0%D0%BC%20%D0%B4%D0%BB%D1%8F%20%D0%B3%D1%83%D0%B1-960x960.png</g:image_link>
+   <g:availability>in_stock</g:availability>
+   <g:price>630.00 UAH</g:price>
+   <g:brand>AV&amp;eco.prof.cosmetics</g:brand>
+   <g:identifier_exists>no</g:identifier_exists>
+   <g:condition>new</g:condition>
+   <g:google_product_category>2844</g:google_product_category>
+   <g:product_type>Обличчя &gt; SPF</g:product_type>
+   <g:unit_pricing_measure>5 g</g:unit_pricing_measure>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Вік</g:attribute_name>
+    <g:attribute_value>10+</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Призначення</g:attribute_name>
+    <g:attribute_value>для губ</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Час застосування</g:attribute_name>
+    <g:attribute_value>день, ніч</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Стать</g:attribute_name>
+    <g:attribute_value>унісекс</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Класифікація</g:attribute_name>
+    <g:attribute_value>дерматокосметика</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Тип шкіри</g:attribute_name>
+    <g:attribute_value>всі типи шкіри</g:attribute_value>
+   </g:product_detail>
+   <g:product_detail>
+    <g:section_name>Опис ознак</g:section_name>
+    <g:attribute_name>Зроблено в</g:attribute_name>
+    <g:attribute_value>Україна</g:attribute_value>
+   </g:product_detail>
+   <g:custom_label_0>Товари партнерів</g:custom_label_0>
    <g:custom_label_3>price_0_799</g:custom_label_3>
   </item>
  </channel>
